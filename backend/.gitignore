@@ -1,0 +1,5 @@
+node_modules/
+.git
+public/*
+# UPLOADS FILE IS NOT BE IGNORED INTENTIONALLY !
+# uploads/*
